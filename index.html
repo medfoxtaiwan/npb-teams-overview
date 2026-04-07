@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NPB 日本職棒 12 球隊總覽</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", "Helvetica Neue", sans-serif;
+    font-size: 15px;
+    color: #222;
+    background: #f0f2f5;
+    padding: 12px;
+    line-height: 1.55;
+  }
+  h1 {
+    text-align: center;
+    font-size: 20px;
+    margin: 8px 0 2px;
+    color: #1a1a2e;
+  }
+  .subtitle {
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 16px;
+  }
+  /* League Header */
+  .league-header {
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 8px;
+    margin: 20px 0 10px;
+  }
+  .league-header.central { background: #c0392b; }
+  .league-header.pacific { background: #2471a3; }
+  .league-header.series  { background: #2c3e50; }
+
+  /* Team Card */
+  .card {
+    background: #fff;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  }
+  .card-header {
+    padding: 10px 14px;
+    color: #fff;
+    font-weight: bold;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .card-header .en-name {
+    font-size: 11px;
+    font-weight: normal;
+    opacity: 0.85;
+  }
+  .central .card-header { background: #e74c3c; }
+  .pacific .card-header { background: #2980b9; }
+  .card-body {
+    padding: 10px 14px 12px;
+  }
+  .card-row {
+    margin-bottom: 8px;
+  }
+  .card-row:last-child { margin-bottom: 0; }
+  .card-label {
+    font-size: 11px;
+    color: #888;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+  }
+  .card-value {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+  }
+  .meta-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 8px;
+  }
+  .meta-item {
+    flex: 1;
+  }
+  .highlight {
+    color: #c0392b;
+    font-weight: bold;
+  }
+  .highlight-blue {
+    color: #2471a3;
+    font-weight: bold;
+  }
+
+  /* Japan Series table - mobile friendly */
+  .series-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  }
+  .series-table th {
+    background: #34495e;
+    color: #fff;
+    padding: 8px 6px;
+    font-size: 12px;
+    text-align: center;
+  }
+  .series-table td {
+    padding: 8px 6px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+  }
+  .series-table tr:nth-child(even) td { background: #f7f9fc; }
+  .series-table td:nth-child(2) { text-align: left; font-weight: bold; }
+
+  .footer {
+    text-align: center;
+    font-size: 10px;
+    color: #aaa;
+    margin-top: 20px;
+    padding-top: 10px;
+    border-top: 1px solid #ddd;
+  }
+</style>
+</head>
+<body>
+
+<h1>NPB 日本職棒 12 球隊總覽</h1>
+<div class="subtitle">中央聯盟 &amp; 太平洋聯盟 | 2026-04-08 整理</div>
+
+<!-- ========== Central League ========== -->
+<div class="league-header central">中央聯盟 Central League</div>
+
+<div class="central">
+<!-- 巨人 -->
+<div class="card">
+  <div class="card-header">讀賣巨人 <span class="en-name">Yomiuri Giants</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">1934</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">東京都</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">NPB 最古老球隊之一，讀賣新聞集團擁有。日本一 22 次、聯盟優勝 47 次，為日職代名詞。1965-73 年「V9」九連霸為史上最強王朝。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">王貞治、長嶋茂雄、松井秀喜、坂本勇人</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value">2024 年阿部慎之助監督帶領重返日本一（擊敗 DeNA），<span class="highlight">睽違 12 年奪冠</span>。戰力穩定維持在聯盟上位。</div></div>
+  </div>
+</div>
+
+<!-- 阪神 -->
+<div class="card">
+  <div class="card-header">阪神虎 <span class="en-name">Hanshin Tigers</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">1935</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">兵庫縣（甲子園）</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">關西精神象徵，球迷狂熱度全日本第一。與巨人的「傳統の一戦」為日職最大宿敵對決。1985 年奪日本一後陷入 38 年低潮。道頓堀跳河文化聞名。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">掛布雅之、藤川球兒、近本光司</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value"><span class="highlight">2023 年大爆發</span>：岡田彰布監督帶領奪中央聯盟冠軍 + 日本一，睽違 38 年再奪總冠軍。2024 年未能衛冕。</div></div>
+  </div>
+</div>
+
+<!-- DeNA -->
+<div class="card">
+  <div class="card-header">橫濱DeNA海灣之星 <span class="en-name">Yokohama DeNA BayStars</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">1950</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">神奈川縣</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">前身大洋鯨，2011 年 DeNA（IT 企業）入主。歷史上長期弱隊，1998 年奪日本一後長期低谷。DeNA 導入數據分析與行銷革新，球場氣氛大幅提升。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">三浦大輔、筒香嘉智、牧秀悟、東克樹</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value">2024 年以第 3 名闖入季後賽，一路殺進日本大賽（敗給巨人）。年輕主力崛起，戰力上升中。</div></div>
+  </div>
+</div>
+
+<!-- 廣島 -->
+<div class="card">
+  <div class="card-header">廣島東洋鯉魚 <span class="en-name">Hiroshima Toyo Carp</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">1950</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">廣島縣</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">NPB 唯一「市民球隊」（無大企業母公司），廣島戰後復興象徵。財力有限靠自主培養聞名。「カープ女子」現象帶動大量女性球迷。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">衣笠祥雄、前田智德、鈴木誠也、新井貴浩</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value">2016-18 年中央聯盟三連霸但未破日本大賽。近年戰力下滑，新井貴浩任監督努力重建中。</div></div>
+  </div>
+</div>
+
+<!-- 養樂多 -->
+<div class="card">
+  <div class="card-header">東京養樂多燕子 <span class="en-name">Tokyo Yakult Swallows</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">1950</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">東京都（神宮球場）</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">養樂多乳酸菌公司擁有。神宮球場「東京音頭」傘舞應援為日職經典。歷史上中小球隊但偶有輝煌。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">野村克也、古田敦也、村上宗隆</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value">2021-22 年連續聯盟冠軍，2021 年日本一。村上宗隆 2022 年三冠王 + 56 轟。但 2023-24 年急速下滑至聯盟下位。</div></div>
+  </div>
+</div>
+
+<!-- 中日 -->
+<div class="card">
+  <div class="card-header">中日龍 <span class="en-name">Chunichi Dragons</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">1936</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">愛知縣（名古屋）</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">中日新聞擁有，名古屋代表球隊。落合博滿監督時代（2004-11）為黃金期，以強投取勝，2007 年奪日本一。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">星野仙一、山本昌、落合博滿</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value">2011 年後長期低潮，打擊火力聯盟最弱。立浪和義監督（2022-24）未能帶來起色，重建之路漫長。</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ========== Pacific League ========== -->
+<div class="league-header pacific">太平洋聯盟 Pacific League</div>
+
+<div class="pacific">
+<!-- 軟銀 -->
+<div class="card">
+  <div class="card-header">福岡軟銀鷹 <span class="en-name">Fukuoka SoftBank Hawks</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">1938</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">福岡縣</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">前身南海鷹 → 大榮鷹，2005 年軟銀入主。投入大量資金打造 NPB 最強軍團。2010 年代共 7 次日本一。「育成の鷹」三軍制度完善，大量育成選手成為主力。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">王貞治（監督）、千賀滉大、柳田悠岐</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value">2021 年後世代交替陣痛，2023 年跌至最下位。2024 年小久保裕紀監督帶領重返太平洋聯盟冠軍。</div></div>
+  </div>
+</div>
+
+<!-- 歐力士 -->
+<div class="card">
+  <div class="card-header">歐力士猛牛 <span class="en-name">Orix Buffaloes</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">2004</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">大阪府</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">近鐵猛牛與歐力士藍浪合併而成（引發球界再編風暴）。近鐵有「いてまえ打線」豪打傳統，藍浪出了鈴木一朗（Ichiro）。合併初期長年墊底。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">鈴木一朗、山本由伸、宮城大弥</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value"><span class="highlight-blue">2021-23 年太平洋三連霸</span>，2022-23 年連續日本一。山本由伸 2024 年赴 MLB 道奇後主力流失，戰力下滑。</div></div>
+  </div>
+</div>
+
+<!-- 羅德 -->
+<div class="card">
+  <div class="card-header">千葉羅德海洋 <span class="en-name">Chiba Lotte Marines</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">1950</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">千葉縣</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">前身每日獵戶星，Lotte 糖果公司擁有。2005 年「史上最強下剋上」從季後賽首輪一路 4-0 橫掃阪神奪日本一（Bobby Valentine 監督）。應援風格獨特狂熱。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">落合博滿、佐佐木朗希、小島和哉</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value">近年戰績中段徘徊。佐佐木朗希（160+ km/h 怪物右腕）為看板球星，2024 年底透過 posting 赴 MLB 道奇。</div></div>
+  </div>
+</div>
+
+<!-- 樂天 -->
+<div class="card">
+  <div class="card-header">東北樂天金鷲 <span class="en-name">Tohoku Rakuten Golden Eagles</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">2005</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">宮城縣（仙台）</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">NPB 最年輕球隊，因球界再編而誕生，三木谷浩史（樂天集團）創辦。創隊首年 38 勝 97 敗。2013 年田中將大 24 勝 0 敗神蹟帶隊奪首座日本一，為 311 震災後「東北復興」象徵。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">田中將大、岸孝之、則本昂大</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value">2013 年後未再進入日本大賽。戰績不佳，今江敏晃監督接任，處於重建階段。</div></div>
+  </div>
+</div>
+
+<!-- 西武 -->
+<div class="card">
+  <div class="card-header">埼玉西武獅 <span class="en-name">Saitama Seibu Lions</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">1950</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">埼玉縣</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">前身西鐵獅，1979 年西武集團入主。1980-90 年代太平洋霸主，多次日本一。近年主力大量流出，球團經營備受質疑。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">松坂大輔、秋山幸二、清原和博</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value"><span class="highlight">2023-24 年連續墊底</span>，2024 年創隊史最差戰績。山川穗高→軟銀、源田壯亮→巨人等主力出走。球團出售傳聞不斷。</div></div>
+  </div>
+</div>
+
+<!-- 火腿 -->
+<div class="card">
+  <div class="card-header">北海道日本火腿鬥士 <span class="en-name">Hokkaido Nippon-Ham Fighters</span></div>
+  <div class="card-body">
+    <div class="meta-row">
+      <div class="meta-item"><div class="card-label">創立</div><div class="card-value">1946</div></div>
+      <div class="meta-item"><div class="card-label">所在地</div><div class="card-value">北海道</div></div>
+    </div>
+    <div class="card-row"><div class="card-label">淵源 / 歷史</div><div class="card-value">前身東映飛人，2004 年從東京遷至北海道後人氣大增。2006、2016 年奪日本一。大谷翔平出身於此（2012-17）。2023 年啟用「ES CON FIELD」號稱亞洲最美球場。</div></div>
+    <div class="card-row"><div class="card-label">代表球星</div><div class="card-value">大谷翔平、達比修有、新庄剛志</div></div>
+    <div class="card-row"><div class="card-label">近況 2023-2025</div><div class="card-value">大谷等主力赴 MLB 後重建中。新庄剛志監督（2022-）話題性十足但戰績尚未突破。清宮幸太郎、萬波中正逐漸成長。</div></div>
+  </div>
+</div>
+</div>
+
+<!-- ========== Japan Series ========== -->
+<div class="league-header series">近年日本大賽 Japan Series</div>
+
+<table class="series-table">
+<thead>
+<tr><th>年度</th><th>日本一冠軍</th><th>比數</th><th>對手</th><th>聯盟</th></tr>
+</thead>
+<tbody>
+<tr><td>2020</td><td>福岡軟銀鷹</td><td>4-0</td><td>讀賣巨人</td><td>太平洋</td></tr>
+<tr><td>2021</td><td>養樂多燕子</td><td>4-2</td><td>歐力士猛牛</td><td>中央</td></tr>
+<tr><td>2022</td><td>歐力士猛牛</td><td>4-2</td><td>養樂多燕子</td><td>太平洋</td></tr>
+<tr><td>2023</td><td>阪神虎</td><td>4-3</td><td>歐力士猛牛</td><td>中央</td></tr>
+<tr><td>2024</td><td>讀賣巨人</td><td>4-2</td><td>DeNA海灣之星</td><td>中央</td></tr>
+</tbody>
+</table>
+
+<div class="footer">NPB 日本職棒 12 球隊淵源與近況總覽 &mdash; 2026-04-08 整理</div>
+
+</body>
+</html>
